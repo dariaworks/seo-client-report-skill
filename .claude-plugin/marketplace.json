@@ -1,0 +1,26 @@
+{
+  "name": "seo-client-report-skill",
+  "owner": {
+    "name": "Dasha Bulaeva",
+    "url": "https://github.com/dashaworks"
+  },
+  "metadata": {
+    "description": "Claude Code & Codex skill that turns Search Console and analytics data into a branded monthly SEO client report published as a live tracked page, via the ReportRoom MCP."
+  },
+  "plugins": [
+    {
+      "name": "seo-client-report-skill",
+      "source": "./",
+      "description": "Claude Code & Codex skill that turns Search Console and analytics data into a branded monthly SEO client report published as a live tracked page, via the ReportRoom MCP.",
+      "version": "0.0.1",
+      "author": {
+        "name": "Dasha Bulaeva",
+        "url": "https://github.com/dashaworks"
+      },
+      "homepage": "https://github.com/dashaworks/seo-client-report-skill",
+      "license": "MIT",
+      "keywords": ["seo-client-report","seo-reporting","client-reporting","agencies","seo","search-console","analytics","claude-skills","codex-skills","mcp"],
+      "category": "productivity"
+    }
+  ]
+}
