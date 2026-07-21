@@ -1,6 +1,6 @@
 # SEO Client Report — a Claude Code & Codex skill for monthly SEO client reporting
 
-> **Status: in development.** The skill content is not published yet.
+> **Status: unreleased.** The skill is written and this repo is private until launch; it has not yet been exercised end-to-end against a live account.
 
 The monthly SEO client report, without the monthly Sunday night. Pull the numbers, write the
 narrative, publish a **branded live page** your client actually opens — instead of a PDF that
