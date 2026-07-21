@@ -8,7 +8,7 @@ dies in an inbox.
 
 Built for SEO consultants and agencies who bill for outcomes and have to prove them every month.
 
-## What it will do
+## What it does
 
 - Pull performance data (Search Console, analytics) for the reporting period and
   **compare it to last period** — a number without its delta is noise.
