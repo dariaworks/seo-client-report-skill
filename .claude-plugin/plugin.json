@@ -1,6 +1,6 @@
 {
   "name": "seo-client-report-skill",
-  "description": "Claude Code & Codex skill that turns Search Console and analytics data into a branded monthly SEO client report published as a live tracked page, via the ReportRoom MCP.",
+  "description": "Automated SEO reporting for Claude Code & Codex: an AI report generator skill that turns the Search Console, GA4, and rank-tracker data you provide into a branded monthly SEO client report, published as a live tracked page via the ReportRoom MCP.",
   "version": "0.1.0",
   "author": {
     "name": "Dasha Bulaeva",
@@ -8,5 +8,5 @@
   },
   "license": "MIT",
   "homepage": "https://github.com/dashaworks/seo-client-report-skill",
-  "keywords": ["seo-client-report","seo-reporting","client-reporting","agencies","seo","search-console","analytics","claude-skills","codex-skills","mcp"]
+  "keywords": ["seo-client-report","seo-reporting","client-report-template","monthly-client-report","automated-reporting","ai-report-generator","client-reporting","agency-reporting","seo-report","search-console","ga4","claude-skills","codex-skills","mcp","reportroom"]
 }
