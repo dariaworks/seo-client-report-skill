@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/social-preview.png" alt="SEO Client Report — an automated SEO reporting skill for Claude Code and Codex: monthly SEO client reports as branded live pages, via the ReportRoom MCP" width="900" />
+</p>
+
 # SEO Client Report — a Claude Code & Codex skill for automated SEO reporting
 
 > **Status: new.** Freshly published and not yet exercised end-to-end against a live account — feedback and issues welcome.
