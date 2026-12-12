@@ -87,7 +87,7 @@ by the skill.
 ## Install
 
 ```bash
-/plugin marketplace add dashaworks/seo-client-report-skill
+/plugin marketplace add dariaworks/seo-client-report-skill
 ```
 
 ## How it works
@@ -116,12 +116,12 @@ across clients.
 
 ## Related skills
 
-- [report-skills](https://github.com/dashaworks/report-skills) — the report-skills hub: the
+- [report-skills](https://github.com/dariaworks/report-skills) — the report-skills hub: the
   general bundle, including a non-SEO client reporter for status reports, audits and campaign
   recaps
-- [data-room-skill](https://github.com/dashaworks/data-room-skill) — a virtual data room skill
+- [data-room-skill](https://github.com/dariaworks/data-room-skill) — a virtual data room skill
   for fundraising and M&A document sharing
-- [share-as-link-skill](https://github.com/dashaworks/share-as-link-skill) — publish any AI
+- [share-as-link-skill](https://github.com/dariaworks/share-as-link-skill) — publish any AI
   output as a live URL
 
 All of them publish through [ReportRoom](https://reportroom.io), the AI report generator
